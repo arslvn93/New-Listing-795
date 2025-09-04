@@ -1,4 +1,6 @@
 [build]
+  # Base directory for the build (root of the repo)
+  base = "."
   # Directory to publish (relative to root of your repo)
   publish = "dist/public"
   # Default build command
