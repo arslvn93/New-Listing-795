@@ -5,6 +5,9 @@ const HomeHighlights = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
+  // Get sections beyond the first 3 (section4 and above)
+  const additionalSections = homeShowcaseSections.slice(3);
+
   useEffect(() => {
     // Add animation classes once the component is mounted
     const observer = new IntersectionObserver((entries) => {
@@ -33,6 +36,11 @@ const HomeHighlights = () => {
     };
   }, []);
 
+  // If there are no additional sections, don't render anything
+  if (additionalSections.length === 0) {
+    return null;
+  }
+
   return (
     <section 
       id="highlights" 
@@ -49,7 +57,7 @@ const HomeHighlights = () => {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
-          {homeShowcaseSections.map((section, index) => (
+          {additionalSections.map((section, index) => (
             <div 
               key={section.id}
               ref={(el) => itemRefs.current[index] = el}

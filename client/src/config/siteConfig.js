@@ -249,6 +249,20 @@ export const packageItems = [
   }
 ];
 
+// neighborhood configuration
+export const neighborhood = {
+  name: "Entertainment District",
+  city: "Toronto",
+  description: "Toronto's Entertainment District is the city's premier destination for culture, dining, and urban living, known for its vibrant atmosphere and world-class amenities.",
+  highlights: [
+    "Steps to theaters, dining, and entertainment venues",
+    "Direct access to PATH underground walkway", 
+    "TTC subway and streetcar connections",
+    "Walk to financial district and shopping",
+    "Vibrant urban lifestyle with 95/100 walk score"
+  ]
+};
+
 // property configuration
 export const property = {
   name: "80 John St",
