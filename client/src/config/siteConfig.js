@@ -1,3 +1,14 @@
+
+//heroVideo configuration - comment out to use fallback image
+export const heroVideo = {
+  url: "https://www.yudiz.com/codepen/studio-r/bg-video.mp4",
+  type: "video/mp4",
+  autoplay: true,
+  loop: true,
+  muted: true,
+  playsInline: true
+};
+
 // contactInfo configuration
 export const contactInfo = {
   agent: {
@@ -47,36 +58,6 @@ export const galleryImages = [
     src: "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1757004643105-2912-80 John St-11.jpg",
     alt: "Luxury bathroom with floor-to-ceiling tile and modern fixtures at 80 John St #2912",
     category: "bathroom"
-  },
-  {
-    id: 6,
-    src: "https://images.unsplash.com/photo-1600047509807-f8e8e01a8d26?auto=format&fit=crop&w=1600&q=80",
-    alt: "80 John St #2912 - Festival Tower exterior view",
-    category: "exterior"
-  },
-  {
-    id: 7,
-    src: "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1600&q=80",
-    alt: "80 John St #2912 - modern skyline exterior view",
-    category: "exterior"
-  },
-  {
-    id: 8,
-    src: "https://images.unsplash.com/photo-1580237072617-771c3ecc4a24?auto=format&fit=crop&w=1600&q=80",
-    alt: "Den or home office with quiet workspace at 80 John St #2912",
-    category: "interior"
-  },
-  {
-    id: 9,
-    src: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=80",
-    alt: "Dining area with modern design at 80 John St #2912",
-    category: "interior"
-  },
-  {
-    id: 10,
-    src: "https://images.unsplash.com/photo-1505692794403-34d4982f88aa?auto=format&fit=crop&w=1600&q=80",
-    alt: "80 John St #2912 - balcony with southeast skyline views",
-    category: "exterior"
   }
 ];
 
@@ -86,25 +67,25 @@ export const homeShowcaseSections = [
     id: "section1",
     title: "Glass-Framed Living",
     description: "An airy open-concept living and dining space wrapped in true floor-to-ceiling windows delivers dramatic light, clean sightlines, and effortless flow for everyday comfort and entertaining.",
-    imageUrl: "https://www.yudiz.com/codepen/studio-r/bg-living.jpg"
+    imageUrl: "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1757004643105-2912-80 John St-11.jpg"
   },
   {
     id: "section2",
     title: "Culinary Haven",
     description: "Custom 2021 kitchen with enlarged island, storage on the seating side, and built-in outlet—perfect for prep, laptops, and hosting—finished with cohesive designer materials and fixtures.",
-    imageUrl: "https://www.yudiz.com/codepen/studio-r/bg-kitchen.jpg"
+    imageUrl: "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1757004602781-2912-80 John St-04.jpg"
   },
   {
     id: "section3",
     title: "Primary Retreat",
     description: "Quiet, well-proportioned bedroom offers serene rest with bright southeast light and easy access to a beautifully retiled bathroom featuring modern fixtures and floor-to-ceiling tile.",
-    imageUrl: "https://www.yudiz.com/codepen/studio-r/bg-badroom.jpg"
+    imageUrl: "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1757004609515-2912-80 John St-14.jpg"
   },
   {
     id: "section4",
     title: "Productive Workspace",
     description: "A true den separates work from life—ideal for focused WFH, a guest nook, or reading lounge—without compromising the openness of the main living area.",
-    imageUrl: "https://www.yudiz.com/codepen/studio-r/bg-office.jpg"
+    imageUrl: "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1757004643105-2912-80 John St-11.jpg"
   }
 ];
 
